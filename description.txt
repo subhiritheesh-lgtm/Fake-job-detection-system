@@ -1,0 +1,11 @@
+Project Title: AI-Based Fake Job Detection System
+
+Description:
+
+The AI-Based Fake Job Detection System is a machine learning-based application designed to identify and detect fraudulent job postings available on online recruitment platforms. Nowadays, many job seekers are becoming victims of fake job advertisements that offer attractive salaries and opportunities to collect personal information or demand money from applicants.
+
+This project uses Artificial Intelligence and Machine Learning techniques to analyze job descriptions and identify whether a job posting is Genuine or Fake. The system examines various features such as job title, company details, job description, salary information, location, requirements, and application details to detect suspicious patterns.
+
+Based on the trained machine learning model, the system predicts the authenticity of the job posting and displays the result to the user. It helps job seekers avoid fraudulent employment opportunities, protects their personal information, and improves online job safety.
+
+The main objective of this project is to develop a smart and user-friendly system that helps users identify fake job advertisements quickly and make safer career decisions.
